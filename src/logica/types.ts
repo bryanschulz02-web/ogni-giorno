@@ -1,7 +1,8 @@
 import type { Card } from 'ts-fsrs'
 
 export type Tijd = 15 | 20 | 30
-export type SessieSoort = Tijd | 3
+/** 3 is de noodversie, 5 en 10 zijn vrijwillig doorgaan na een sessie. */
+export type SessieSoort = Tijd | 3 | 5 | 10
 export type Blok = 'luisteren' | 'praten' | 'beide' | 'grammatica'
 export type Richting = 'it-nl' | 'nl-it'
 export type Oordeel = 'niet' | 'moeilijk' | 'goed'

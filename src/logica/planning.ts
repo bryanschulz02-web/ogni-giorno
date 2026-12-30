@@ -1,7 +1,7 @@
 import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Card, type Grade } from 'ts-fsrs'
 import { dag, eindeVanDag } from './datum'
 import type { Beoordeling, Inhoud, Kaartstand, Oordeel, SessieSoort } from './types'
-import { VERDELING } from './tijd'
+import { isExtra, VERDELING } from './tijd'
 
 // Hele dagen als interval. Herhalen binnen een sessie regelt de wachtrij zelf.
 const f = fsrs(generatorParameters({ request_retention: 0.9, enable_fuzz: true, enable_short_term: false, maximum_interval: 365 }))
@@ -11,6 +11,9 @@ const GRAAD: Record<Oordeel, Grade> = { niet: Rating.Again, moeilijk: Rating.Har
 export const OMDRAAI_DAGEN = 7
 /** Vanaf deze stabiliteit, in de moeilijke richting, telt een woord als echt gekend. */
 export const KEN_DAGEN = 21
+
+/** Ook wie blijft doorgaan krijgt niet meer nieuwe kaarten op een dag, anders volgt later een berg herhalingen. */
+export const MAX_NIEUW_PER_DAG = 12
 
 export const SECONDEN_PER_HERHALING = 14
 export const SECONDEN_PER_NIEUWE = 40
@@ -45,7 +48,8 @@ export function aantalNieuw(soort: SessieSoort, herhalingen: number, alNieuw: nu
   const v = VERDELING[soort]
   const over = v.flashcards * 60 - herhalingen * SECONDEN_PER_HERHALING
   if (over < SECONDEN_PER_NIEUWE) return 0
-  return Math.max(0, Math.min(v.maxNieuw - alNieuw, Math.floor(over / SECONDEN_PER_NIEUWE)))
+  const ruimte = isExtra(soort) ? Math.min(v.maxNieuw, MAX_NIEUW_PER_DAG - alNieuw) : v.maxNieuw - alNieuw
+  return Math.max(0, Math.min(ruimte, Math.floor(over / SECONDEN_PER_NIEUWE)))
 }
 
 export interface Beurt { id: string; soort: 'herhaling' | 'kennismaking' | 'eerste' | 'nogmaals' }
@@ -72,6 +76,11 @@ export function maakWachtrij(o: {
     const groep = vers.slice(i, i + 3)
     groep.forEach(k => rij.push({ id: k.id, soort: 'kennismaking' }))
     groep.forEach(k => rij.push({ id: k.id, soort: 'eerste' }))
+  }
+  if (o.soort === 5) {
+    // Vul aan met de lastigste kaarten van vandaag. Dat is vrij oefenen, zonder effect op het schema.
+    const inRij = new Set(rij.map(b => b.id))
+    moeilijkste(o.standen.filter(s => dag(s.gewijzigd) === dag(o.nu) && !inRij.has(s.id)), 12).forEach(s => rij.push({ id: s.id, soort: 'nogmaals' }))
   }
   return rij
 }

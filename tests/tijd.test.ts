@@ -6,7 +6,7 @@ import type { Blok, SessieSoort } from '../src/logica/types'
 const MIN = 60000
 const start = (soort: SessieSoort, blok: Blok | null) => begin({ id: 'x', nu: 0, soort, blok, uitspraak: null, onderwerpLuisteren: 'koffie', onderwerpPraten: 'koffie' })
 
-test.each([3, 15, 20, 30] as const)('de onderdelen van %i minuten zijn samen precies de gekozen tijd', s => {
+test.each([3, 5, 10, 15, 20, 30] as const)('de onderdelen van %i minuten zijn samen precies de gekozen tijd', s => {
   const v = VERDELING[s]
   expect(v.flashcards + v.hoofdblok + v.afronden).toBe(s)
   expect(grenzen(0, s).einde).toBe(s * MIN)
@@ -16,13 +16,13 @@ test('verdeling en maxima zoals afgesproken', () => {
   expect(VERDELING[20]).toEqual({ flashcards: 7, hoofdblok: 11, afronden: 2, maxNieuw: 7, maxFouten: 5 })
   expect(VERDELING[30]).toEqual({ flashcards: 9, hoofdblok: 19, afronden: 2, maxNieuw: 8, maxFouten: 5 })
 })
-test.each([[15, 'praten'], [20, 'luisteren'], [30, 'beide'], [15, 'grammatica'], [3, null]] as const)(
+test.each([[15, 'praten'], [20, 'luisteren'], [30, 'beide'], [15, 'grammatica'], [3, null], [5, null], [10, 'praten']] as const)(
   'een sessie van %i minuten (%s) loopt zonder enige tik nooit uit', (soort, blok) => {
     let a = start(soort, blok), klaar = -1
     const fasen = new Set<string>()
     for (let nu = 0; nu <= 40 * MIN && klaar < 0; nu += 500) { a = tik(a, nu); fasen.add(a.fase); if (a.fase === 'klaar') klaar = nu }
     expect(klaar).toBe(soort * MIN)
-    if (soort !== 3) expect([...fasen]).toEqual(['flashcards', 'hoofdblok', 'afronden', 'klaar'])
+    if (soort !== 3 && soort !== 5) expect([...fasen]).toEqual(['flashcards', 'hoofdblok', 'afronden', 'klaar'])
   })
 test('30 minuten: 9 luisteren, dan 10 praten', () => {
   let a = tik(start(30, 'beide'), 9 * MIN)

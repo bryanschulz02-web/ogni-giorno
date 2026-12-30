@@ -104,7 +104,7 @@ export function zetFoutenOpen(open: boolean) { zet({ foutenOpen: open }); bewaar
 
 export function startSessie(soort: SessieSoort) {
   const nu = Date.now(), s = staat, vandaag = dag(nu)
-  if (soort !== 3) stelIn({ tijd: soort })
+  if (soort === 15 || soort === 20 || soort === 30) stelIn({ tijd: soort })
   const blok = kiesHoofdblok({ soort, sessies: s.sessies, nu, toetsdag: s.instellingen.toetsdag, online: navigator.onLine })
   const luistert = blok === 'luisteren' || blok === 'beide'
   const uitspraak = luistert && isUitspraakfase(s.sessies, UITSPRAAK.map(u => u.id), vandaag)

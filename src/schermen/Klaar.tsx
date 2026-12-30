@@ -3,7 +3,7 @@ import { huidigeStreak, useStaat, type Uitslag } from '../opslag'
 import { minutenInWeek, STEDEN, weekdoelDeel, XP } from '../logica/beloning'
 import { aantal } from './deel'
 
-export function Klaar({ u, terug, naarReis }: { u: Uitslag; terug: () => void; naarReis: () => void }) {
+export function Klaar({ u, door, terug, naarReis }: { u: Uitslag; door: (s: 5 | 10) => void; terug: () => void; naarReis: () => void }) {
   const s = useStaat(), x = u.sessie
   const { lengte } = huidigeStreak(s)
   const min = minutenInWeek(s.sessies, x.datum), doel = s.instellingen.weekdoel
@@ -24,6 +24,8 @@ export function Klaar({ u, terug, naarReis }: { u: Uitslag; terug: () => void; n
       {x.eindbaas !== null && <p className="uitleg midden">Eindbaas: {aantal(x.eindbaas, 'treffer', 'treffers')}</p>}
       {u.fouten > 0 && <p className="uitleg midden">{aantal(u.fouten, 'fout is nu een flashcard', 'fouten zijn nu flashcards')}.</p>}
       {x.foutenLater && <p className="uitleg midden">Je fouten uit het gesprek kun je aan het begin van de volgende sessie invoeren.</p>}
+      <section className="doorgaan"><h2>Nog zin om door te gaan?</h2>
+        <div className="knoppen"><button className="knop" onClick={() => door(5)}>Nog 5 min</button><button className="knop" onClick={() => door(10)}>Nog 10 min</button></div></section>
     </div>
     <div className="onder"><button className="knop hoofd" onClick={terug}>Klaar</button></div>
   </main>

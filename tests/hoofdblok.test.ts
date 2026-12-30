@@ -18,6 +18,10 @@ test('30 minuten doet allebei, noodversie niets, offline luisteren', () => {
   expect(kies([], '2026-03-02', { soort: 3 })).toBe(null)
   expect(kies([L('2026-03-02')], '2026-03-03', { online: false })).toBe('luisteren')
 })
+test('doorgaan: 5 minuten alleen kaarten, 10 minuten het andere onderdeel', () => {
+  expect(kies([L('2026-03-02')], '2026-03-02', { soort: 5 })).toBe(null)
+  expect(kies([L('2026-03-02')], '2026-03-02', { soort: 10 })).toBe('praten')
+})
 test('toets op zondag, en gemist dan in de eerstvolgende sessie', () => {
   const s = [L('2026-03-02'), P('2026-03-07')]
   expect(kies(s, '2026-03-07')).not.toBe('grammatica')

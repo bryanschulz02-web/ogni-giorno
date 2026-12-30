@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { huidig, useStaat, wijzigActief, zetFoutenOpen } from '../opslag'
 import { kortIn, tik, verder } from '../logica/sessie'
-import { luisterEinde, voortgang } from '../logica/tijd'
+import { alleenKaarten, luisterEinde, VERDELING, voortgang } from '../logica/tijd'
 import { stop } from '../spraak'
 import { Flashcards } from './Flashcards'
 import { Luisteren, Uitspraak } from './Luisteren'
@@ -47,7 +47,7 @@ export function SessieScherm({ klaar }: { klaar: () => void }) {
 
   return <main className="scherm sessie">
     <header className="kop">
-      <div className="rij"><h1>{TITEL[deel]}</h1><button className="stop" onClick={() => wijzigActief(x => ({ ...kortIn(x, Date.now()), laatstActief: Date.now() }))}>{a.fase === 'afronden' || a.soort === 3 ? 'Stop' : 'Inkorten'}</button></div>
+      <div className="rij"><h1>{TITEL[deel]}</h1><button className="stop" onClick={() => wijzigActief(x => ({ ...kortIn(x, Date.now()), laatstActief: Date.now() }))}>{a.fase === 'afronden' || alleenKaarten(a.soort) ? 'Stop' : 'Inkorten'}</button></div>
       <div className="balk dun" role="progressbar" aria-label="Voortgang van je sessie" aria-valuenow={Math.round(100 * voortgang(nu, a.start, a.grenzen))}><i style={{ width: `${100 * voortgang(nu, a.start, a.grenzen)}%` }} /></div>
     </header>
     {a.fase === 'flashcards' && (inhaal
@@ -57,6 +57,6 @@ export function SessieScherm({ klaar }: { klaar: () => void }) {
     {deel === 'praten' && <Praten onderwerp={a.onderwerpPraten!} einde={a.grenzen.hoofdblok} klaar={door} />}
     {deel === 'uitleg' && <GrammaticaDeel klaar={door} />}
     {deel === 'toets' && <Toets klaar={door} />}
-    {a.fase === 'afronden' && <Fouten titel="Wat ging er mis?" max={a.soort === 15 ? 3 : 5} klaar={door} />}
+    {a.fase === 'afronden' && <Fouten titel="Wat ging er mis?" max={VERDELING[a.soort].maxFouten} klaar={door} />}
   </main>
 }

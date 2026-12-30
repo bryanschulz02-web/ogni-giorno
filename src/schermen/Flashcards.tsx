@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { huidig, verwerk, vindKaart, alleInhoud } from '../opslag'
+import { huidig, verwerk, vindKaart, alleInhoud, wijzigActief } from '../opslag'
 import { maakWachtrij, zetTerug, type Beurt } from '../logica/planning'
 import type { Inhoud, Oordeel, Richting, SessieSoort } from '../logica/types'
 import { kaal } from '../inhoud'
@@ -76,11 +76,13 @@ export function Flashcards({ soort, klaar }: { soort: SessieSoort; klaar: () => 
   if (leeg) return null
   const [b, ...rest] = rij
   const k = vindKaart(b.id)!
+  const tel = () => wijzigActief(a => ({ ...a, geoefend: (a.geoefend ?? 0) + 1 }))
   const door = (r: Beurt[]) => { zetRij(r); zetN(n + 1) }
-  if (b.soort === 'kennismaking') return <Kennismaking key={n} k={k} verder={() => door(rest)} />
+  if (b.soort === 'kennismaking') return <Kennismaking key={n} k={k} verder={() => { tel(); door(rest) }} />
   const richting = huidig().standen.find(s => s.id === b.id)?.richting ?? 'it-nl'
   return <Kaart key={n} k={k} richting={richting} label={b.soort === 'nogmaals' ? 'Nog een keer' : undefined} opOordeel={o => {
     if (b.soort !== 'nogmaals') verwerk(b.id, o)
+    else tel()
     door(o === 'niet' ? zetTerug(rest, b.id) : rest)
   }} />
 }

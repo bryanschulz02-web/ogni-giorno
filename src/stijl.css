@@ -72,6 +72,7 @@ textarea{width:100%;background:var(--vlak);border:2px solid var(--lijn);border-r
 .feest{background:var(--geel);color:var(--grond);text-align:center;gap:2px;align-items:center;width:100%}
 .snippers{position:absolute;inset:0;pointer-events:none}.snippers i{position:absolute;top:-20px;width:10px;height:16px;border-radius:3px;opacity:0;animation:val 2.2s ease-in forwards}
 @keyframes val{0%{opacity:1}80%{opacity:1}to{opacity:0;transform:translate(var(--x),85dvh) rotate(var(--r))}}
+.doorgaan{display:flex;flex-direction:column;gap:12px;text-align:center;margin-top:8px}
 /* reis */
 .reisraster,.stapel{display:flex;flex-direction:column;gap:16px}.landkaart{padding:12px;margin:0}.landkaart svg{width:100%;max-height:58dvh;stroke:none}.land{fill:var(--vlak2);stroke:var(--lijn);stroke-width:1.5}
 .route{fill:none;stroke:var(--lijn);stroke-width:2.5;stroke-dasharray:1 6}.route.aan{stroke:var(--geel);stroke-dasharray:none}

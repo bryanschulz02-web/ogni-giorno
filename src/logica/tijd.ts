@@ -5,10 +5,15 @@ export interface Verdeling { flashcards: number; hoofdblok: number; afronden: nu
 /** Minuten per onderdeel. Samen zijn ze precies de gekozen tijd. */
 export const VERDELING: Record<SessieSoort, Verdeling> = {
   3: { flashcards: 3, hoofdblok: 0, afronden: 0, maxNieuw: 0, maxFouten: 0 },
+  5: { flashcards: 5, hoofdblok: 0, afronden: 0, maxNieuw: 3, maxFouten: 3 },
+  10: { flashcards: 3, hoofdblok: 6, afronden: 1, maxNieuw: 2, maxFouten: 3 },
   15: { flashcards: 6, hoofdblok: 8, afronden: 1, maxNieuw: 5, maxFouten: 3 },
   20: { flashcards: 7, hoofdblok: 11, afronden: 2, maxNieuw: 7, maxFouten: 5 },
   30: { flashcards: 9, hoofdblok: 19, afronden: 2, maxNieuw: 8, maxFouten: 5 },
 }
+
+export const alleenKaarten = (s: SessieSoort) => VERDELING[s].hoofdblok === 0
+export const isExtra = (s: SessieSoort) => s === 5 || s === 10
 
 export type Fase = 'flashcards' | 'hoofdblok' | 'afronden' | 'klaar'
 export interface Grenzen { flashcards: number; hoofdblok: number; einde: number }

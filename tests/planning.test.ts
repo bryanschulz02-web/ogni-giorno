@@ -43,6 +43,15 @@ test('maximum nieuwe kaarten geldt per tijd en per dag', () => {
   expect([15, 20, 30, 3].map(s => aantalNieuw(s as 15, 0, 0))).toEqual([5, 7, 8, 0])
   expect(aantalNieuw(15, 0, 4)).toBe(1); expect(aantalNieuw(15, 0, 9)).toBe(0); expect(aantalNieuw(15, 26, 0)).toBe(0)
 })
+test('doorgaan: een paar extra nieuwe kaarten, met een dagmaximum en zonder bij achterstand', () => {
+  expect(aantalNieuw(5, 0, 5)).toBe(3); expect(aantalNieuw(10, 0, 5)).toBe(2)
+  expect(aantalNieuw(5, 0, 11)).toBe(1); expect(aantalNieuw(5, 0, 12)).toBe(0); expect(aantalNieuw(5, 30, 0)).toBe(0)
+})
+test('doorgaan 5 minuten: nooit leeg, vult aan met kaarten van vandaag buiten het schema', () => {
+  const standen = ['a', 'b'].map(id => beoordeel(undefined, id, 'goed', nu))
+  const beoordelingen = Array.from({ length: 12 }, (_, i) => ({ id: 'b' + i, kaart: 'x', op: nu, oordeel: 'goed' as const, nieuw: true }))
+  expect(rij({ soort: 5, standen, beoordelingen }).map(x => x.soort)).toEqual(['nogmaals', 'nogmaals'])
+})
 test('nieuwe kaart: eerst kennismaken, later zelf ophalen', () => {
   const r = rij({})
   for (const id of new Set(r.map(x => x.id))) {

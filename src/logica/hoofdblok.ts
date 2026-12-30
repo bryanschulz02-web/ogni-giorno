@@ -1,4 +1,5 @@
 import { dag, plusDagen, vanDag, verschil } from './datum'
+import { alleenKaarten } from './tijd'
 import type { Blok, Sessie, SessieSoort } from './types'
 
 export const UITSPRAAK_DAGEN = 14
@@ -20,7 +21,7 @@ export function toetsNodig(sessies: Sessie[], vandaag: string, toetsdag: number)
 
 /** Kiest wat je het langst niet hebt gedaan, los van de weekdag. */
 export function kiesHoofdblok(o: { soort: SessieSoort; sessies: Sessie[]; nu: number; toetsdag: number; online: boolean }): Blok | null {
-  if (o.soort === 3) return null
+  if (alleenKaarten(o.soort)) return null
   if (toetsNodig(o.sessies, dag(o.nu), o.toetsdag)) return 'grammatica'
   if (!o.online) return 'luisteren'
   if (o.soort === 30) return 'beide'
@@ -43,7 +44,7 @@ export function minstGedaan(ids: string[], gedaan: (string | null)[]): string {
 }
 
 /** Hoe lang een luistertekst mag zijn. */
-export const maxZinnen = (soort: SessieSoort) => (soort === 15 ? 6 : soort === 20 ? 8 : 7)
+export const maxZinnen = (soort: SessieSoort) => (soort === 10 ? 5 : soort === 15 ? 6 : soort === 20 ? 8 : 7)
 
 /** Eén punt per 2 weken: de eerste week uitleg, de tweede week andere oefeningen. */
 export function grammaticaPunt(sessies: Sessie[], punten: number): { punt: number; reeks: 0 | 1; herhaling: boolean } {

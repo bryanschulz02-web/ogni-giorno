@@ -41,11 +41,11 @@ export function App() {
   }, [s.geladen])
 
   if (!s.geladen) return <main className="scherm" aria-busy="true" />
-  const start = (t: SessieSoort) => { ontgrendel(); startSessie(t); zetBezig(true); window.scrollTo(0, 0) }
+  const start = (t: SessieSoort) => { ontgrendel(); zetUitslag(null); startSessie(t); zetBezig(true); window.scrollTo(0, 0) }
   const fout = s.fout && <p className="melding fout" role="alert">{s.fout}</p>
 
   if (bezig && s.actief) return <>{fout}<SessieScherm klaar={sluit} /></>
-  if (uitslag) return <>{fout}<Klaar u={uitslag} terug={() => zetUitslag(null)} naarReis={() => { zetUitslag(null); zetTab('reis') }} /></>
+  if (uitslag) return <>{fout}<Klaar u={uitslag} door={start} terug={() => zetUitslag(null)} naarReis={() => { zetUitslag(null); zetTab('reis') }} /></>
   return <div className="schil">
     {fout}
     {tab === 'start' && <Start start={start} hervat={() => { ontgrendel(); zetBezig(true) }} naarInstellen={() => zetTab('instellen')} />}

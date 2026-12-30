@@ -1,6 +1,6 @@
 import { dag } from './datum'
 import { xpVoorSessie } from './beloning'
-import { geoefendeSeconden, grenzen, grammaticaEinde, luisterEinde, volgendeFase, VERDELING, type Fase, type Grenzen } from './tijd'
+import { alleenKaarten, geoefendeSeconden, grenzen, grammaticaEinde, luisterEinde, volgendeFase, VERDELING, type Fase, type Grenzen } from './tijd'
 import type { Blok, Oordeel, Sessie, SessieSoort } from './types'
 
 export type Deel = 'luisteren' | 'praten' | 'uitleg' | 'toets'
@@ -20,6 +20,8 @@ export interface Actief {
   onderwerpPraten: string | null
   oordelen: Oordeel[]
   nieuw: number
+  /** Nagezegde en vrij geoefende kaarten, buiten het herhaalschema. */
+  geoefend?: number
   stappen: number
   luisteren: boolean
   praten: number
@@ -71,7 +73,7 @@ function naar(a: Actief, fase: Fase, nu: number): Actief {
 
 /** De gebruiker is klaar met dit onderdeel: ga door naar het volgende. */
 export function verder(a: Actief, nu: number): Actief {
-  if (a.fase === 'flashcards') return naar(a, a.soort === 3 ? 'klaar' : 'hoofdblok', nu)
+  if (a.fase === 'flashcards') return naar(a, alleenKaarten(a.soort) ? 'klaar' : 'hoofdblok', nu)
   if (a.fase === 'hoofdblok') {
     if (a.deel === 'luisteren' && a.blok === 'beide') return { ...sluitDeel(a), deel: 'praten' }
     if (a.deel === 'uitleg') return { ...sluitDeel(a), deel: 'toets' }
@@ -97,7 +99,7 @@ export function tik(a: Actief, nu: number): Actief {
 export function kortIn(a: Actief, nu: number): Actief {
   if (a.fase === 'klaar') return a
   const eindigt = { ...a, ingekort: true }
-  if (a.soort === 3 || a.fase === 'afronden') return { ...eindigt, fase: 'klaar', deel: null }
+  if (alleenKaarten(a.soort) || a.fase === 'afronden') return { ...eindigt, fase: 'klaar', deel: null }
   const einde = Math.min(a.grenzen.einde, nu + VERDELING[a.soort].afronden * 60000)
   return {
     ...eindigt, fase: 'afronden', deel: null, praten: a.praten + (a.gesprekBezig ? 1 : 0), gesprekBezig: false,
@@ -105,7 +107,7 @@ export function kortIn(a: Actief, nu: number): Actief {
   }
 }
 
-export const isLeeg = (a: Actief) => a.oordelen.length === 0 && a.nieuw === 0 && a.praten === 0 && !a.luisteren && !a.grammatica && a.foutenBewaard === 0
+export const isLeeg = (a: Actief) => a.oordelen.length === 0 && a.nieuw === 0 && !a.geoefend && a.praten === 0 && !a.luisteren && !a.grammatica && a.foutenBewaard === 0
 
 export function naarSessie(a: Actief): Sessie {
   return {
