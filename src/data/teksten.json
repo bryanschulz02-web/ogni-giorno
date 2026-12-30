@@ -1,0 +1,1422 @@
+[
+ {
+  "id": "koffie",
+  "titel": "Koffie bestellen",
+  "zinnen": [
+   [
+    "Marco entra in un bar.",
+    "Marco gaat een bar binnen."
+   ],
+   [
+    "Prende un caffè e un cornetto.",
+    "Hij neemt een koffie en een croissant."
+   ],
+   [
+    "Paga due euro e cinquanta.",
+    "Hij betaalt twee euro vijftig."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wat neemt Marco bij zijn koffie?",
+   "goed": "Een croissant",
+   "fout": [
+    "Een broodje",
+    "Een ijsje"
+   ]
+  },
+  "praten": {
+   "situatie": "Je staat aan de bar in Italië. Bestel een koffie en iets te eten, vraag wat het kost en betaal.",
+   "rol": "barista",
+   "zinnen": [
+    [
+     "Vorrei un caffè, per favore.",
+     "Ik wil graag een koffie, alstublieft."
+    ],
+    [
+     "Avete un cornetto?",
+     "Hebt u een croissant?"
+    ],
+    [
+     "Quanto costa?",
+     "Hoeveel kost het?"
+    ],
+    [
+     "Ecco, grazie. Arrivederci!",
+     "Alstublieft, bedankt. Tot ziens!"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "kennismaken",
+  "titel": "Kennismaken",
+  "zinnen": [
+   [
+    "Ciao, mi chiamo Sara.",
+    "Hoi, ik heet Sara."
+   ],
+   [
+    "Sono olandese e abito a Utrecht.",
+    "Ik ben Nederlandse en ik woon in Utrecht."
+   ],
+   [
+    "Sono qui in vacanza con mia sorella.",
+    "Ik ben hier op vakantie met mijn zus."
+   ],
+   [
+    "E tu, come ti chiami?",
+    "En jij, hoe heet je?"
+   ]
+  ],
+  "vraag": {
+   "vraag": "Met wie is Sara op vakantie?",
+   "goed": "Met haar zus",
+   "fout": [
+    "Met haar moeder",
+    "Met een vriend"
+   ]
+  },
+  "praten": {
+   "situatie": "Je ontmoet iemand op een terras. Stel je voor, vertel waar je vandaan komt en vraag hetzelfde terug.",
+   "rol": "een vriendelijke Italiaan van jouw leeftijd",
+   "zinnen": [
+    [
+     "Ciao, mi chiamo...",
+     "Hoi, ik heet..."
+    ],
+    [
+     "Sono olandese.",
+     "Ik ben Nederlands."
+    ],
+    [
+     "Di dove sei?",
+     "Waar kom je vandaan?"
+    ],
+    [
+     "Piacere!",
+     "Aangenaam!"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "weg",
+  "titel": "De weg vragen",
+  "zinnen": [
+   [
+    "Scusi, dov'è la stazione?",
+    "Pardon, waar is het station?"
+   ],
+   [
+    "Vada sempre dritto.",
+    "Gaat u steeds rechtdoor."
+   ],
+   [
+    "Al semaforo giri a destra.",
+    "Bij het stoplicht slaat u rechtsaf."
+   ],
+   [
+    "La stazione è davanti alla piazza.",
+    "Het station is tegenover het plein."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wat moet je doen bij het stoplicht?",
+   "goed": "Rechtsaf",
+   "fout": [
+    "Linksaf",
+    "Rechtdoor"
+   ]
+  },
+  "praten": {
+   "situatie": "Je bent verdwaald. Vraag een voorbijganger waar het station is, of het ver is en welke kant je op moet.",
+   "rol": "een voorbijganger",
+   "zinnen": [
+    [
+     "Scusi, dov'è la stazione?",
+     "Pardon, waar is het station?"
+    ],
+    [
+     "È lontano da qui?",
+     "Is het ver van hier?"
+    ],
+    [
+     "A destra o a sinistra?",
+     "Rechts of links?"
+    ],
+    [
+     "Può ripetere, per favore?",
+     "Kunt u dat herhalen, alstublieft?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "restaurant",
+  "titel": "In het restaurant",
+  "zinnen": [
+   [
+    "Buonasera, un tavolo per due, per favore.",
+    "Goedenavond, een tafel voor twee, alstublieft."
+   ],
+   [
+    "Prendiamo una pizza e un'insalata.",
+    "We nemen een pizza en een salade."
+   ],
+   [
+    "Da bere vorrei un bicchiere di vino rosso.",
+    "Te drinken wil ik graag een glas rode wijn."
+   ],
+   [
+    "La cena è molto buona.",
+    "Het avondeten is erg lekker."
+   ],
+   [
+    "Il conto, per favore!",
+    "De rekening, alstublieft!"
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wat drinken ze?",
+   "goed": "Rode wijn",
+   "fout": [
+    "Witte wijn",
+    "Bier"
+   ]
+  },
+  "praten": {
+   "situatie": "Je eet in een restaurant. Vraag om een tafel, bestel eten en drinken en vraag om de rekening.",
+   "rol": "de ober",
+   "zinnen": [
+    [
+     "Un tavolo per due, per favore.",
+     "Een tafel voor twee, alstublieft."
+    ],
+    [
+     "Come primo prendo la pasta.",
+     "Als eerste gang neem ik de pasta."
+    ],
+    [
+     "Che cosa mi consiglia?",
+     "Wat raadt u me aan?"
+    ],
+    [
+     "Il conto, per favore.",
+     "De rekening, alstublieft."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "markt",
+  "titel": "Op de markt",
+  "zinnen": [
+   [
+    "Oggi c'è il mercato in piazza.",
+    "Vandaag is er markt op het plein."
+   ],
+   [
+    "Compro un chilo di mele e due limoni.",
+    "Ik koop een kilo appels en twee citroenen."
+   ],
+   [
+    "La frutta è fresca e non è cara.",
+    "Het fruit is vers en niet duur."
+   ],
+   [
+    "Il signore è molto gentile.",
+    "De meneer is erg aardig."
+   ],
+   [
+    "Mi dà anche una pesca!",
+    "Hij geeft me ook een perzik!"
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wat krijgt de klant erbij?",
+   "goed": "Een perzik",
+   "fout": [
+    "Een citroen",
+    "Een appel"
+   ]
+  },
+  "praten": {
+   "situatie": "Je staat bij een groentekraam. Koop fruit en groente, vraag de prijs en vraag of het vers is.",
+   "rol": "de marktkoopman",
+   "zinnen": [
+    [
+     "Vorrei un chilo di mele.",
+     "Ik wil graag een kilo appels."
+    ],
+    [
+     "Quanto costa al chilo?",
+     "Hoeveel kost het per kilo?"
+    ],
+    [
+     "È troppo caro.",
+     "Het is te duur."
+    ],
+    [
+     "È tutto, grazie.",
+     "Dat is alles, bedankt."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "familie",
+  "titel": "Je familie",
+  "zinnen": [
+   [
+    "La mia famiglia è piccola.",
+    "Mijn familie is klein."
+   ],
+   [
+    "Ho un fratello e una sorella.",
+    "Ik heb een broer en een zus."
+   ],
+   [
+    "Mio fratello è alto e ha gli occhi verdi.",
+    "Mijn broer is lang en heeft groene ogen."
+   ],
+   [
+    "Mia sorella abita a Roma con suo marito.",
+    "Mijn zus woont in Rome met haar man."
+   ],
+   [
+    "La domenica mangiamo tutti insieme.",
+    "Op zondag eten we allemaal samen."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Waar woont de zus?",
+   "goed": "In Rome",
+   "fout": [
+    "In Milaan",
+    "Bij haar broer"
+   ]
+  },
+  "praten": {
+   "situatie": "Je praat met een kennis over familie. Vertel wie er in je familie zijn en stel vragen terug.",
+   "rol": "een nieuwsgierige kennis",
+   "zinnen": [
+    [
+     "Ho un fratello.",
+     "Ik heb een broer."
+    ],
+    [
+     "Come si chiama?",
+     "Hoe heet hij of zij?"
+    ],
+    [
+     "Quanti anni ha?",
+     "Hoe oud is hij of zij?"
+    ],
+    [
+     "E tu, hai figli?",
+     "En jij, heb je kinderen?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "trein",
+  "titel": "Met de trein",
+  "zinnen": [
+   [
+    "Vorrei un biglietto per Firenze.",
+    "Ik wil graag een kaartje naar Florence."
+   ],
+   [
+    "Solo andata o andata e ritorno?",
+    "Enkele reis of retour?"
+   ],
+   [
+    "Andata e ritorno, per favore.",
+    "Retour, alstublieft."
+   ],
+   [
+    "Il treno parte alle dieci dal binario tre.",
+    "De trein vertrekt om tien uur van spoor drie."
+   ],
+   [
+    "Oggi però ha cinque minuti di ritardo.",
+    "Vandaag heeft hij echter vijf minuten vertraging."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Van welk spoor vertrekt de trein?",
+   "goed": "Spoor drie",
+   "fout": [
+    "Spoor vijf",
+    "Spoor tien"
+   ]
+  },
+  "praten": {
+   "situatie": "Je bent op het station. Koop een kaartje naar Florence en vraag hoe laat en van welk spoor de trein vertrekt.",
+   "rol": "de medewerker van het loket",
+   "zinnen": [
+    [
+     "Un biglietto per Firenze, per favore.",
+     "Een kaartje naar Florence, alstublieft."
+    ],
+    [
+     "A che ora parte il treno?",
+     "Hoe laat vertrekt de trein?"
+    ],
+    [
+     "Da quale binario?",
+     "Van welk spoor?"
+    ],
+    [
+     "Devo cambiare?",
+     "Moet ik overstappen?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ijs",
+  "titel": "Een ijsje halen",
+  "zinnen": [
+   [
+    "Oggi fa molto caldo.",
+    "Vandaag is het erg warm."
+   ],
+   [
+    "Andiamo in gelateria?",
+    "Zullen we naar de ijssalon gaan?"
+   ],
+   [
+    "Io prendo limone e fragola.",
+    "Ik neem citroen en aardbei."
+   ],
+   [
+    "Tu preferisci il cioccolato, vero?",
+    "Jij hebt liever chocolade, toch?"
+   ],
+   [
+    "Mangiamo il gelato al parco.",
+    "We eten het ijsje in het park op."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Waar eten ze het ijsje?",
+   "goed": "In het park",
+   "fout": [
+    "Op het strand",
+    "Thuis"
+   ]
+  },
+  "praten": {
+   "situatie": "Je haalt een ijsje. Vraag welke smaken er zijn, kies twee smaken en vraag de prijs.",
+   "rol": "de ijsverkoper",
+   "zinnen": [
+    [
+     "Quali gusti avete?",
+     "Welke smaken hebt u?"
+    ],
+    [
+     "Vorrei due gusti.",
+     "Ik wil graag twee smaken."
+    ],
+    [
+     "Un cono o una coppetta?",
+     "Een hoorntje of een bakje?"
+    ],
+    [
+     "Con panna, per favore.",
+     "Met slagroom, alstublieft."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "weer",
+  "titel": "Praten over het weer",
+  "zinnen": [
+   [
+    "Che tempo fa oggi?",
+    "Wat voor weer is het vandaag?"
+   ],
+   [
+    "Stamattina piove e fa freddo.",
+    "Vanochtend regent het en is het koud."
+   ],
+   [
+    "Prendo l'ombrello e la giacca.",
+    "Ik neem de paraplu en de jas."
+   ],
+   [
+    "Domani invece c'è il sole.",
+    "Morgen schijnt juist de zon."
+   ],
+   [
+    "Allora domani facciamo una passeggiata!",
+    "Dan maken we morgen een wandeling!"
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wat voor weer is het morgen?",
+   "goed": "Zonnig",
+   "fout": [
+    "Regenachtig",
+    "Het sneeuwt"
+   ]
+  },
+  "praten": {
+   "situatie": "Je maakt een praatje met je buurman over het weer en jullie plannen voor morgen.",
+   "rol": "de buurman",
+   "zinnen": [
+    [
+     "Che tempo fa?",
+     "Wat voor weer is het?"
+    ],
+    [
+     "Oggi fa caldo.",
+     "Vandaag is het warm."
+    ],
+    [
+     "Domani piove.",
+     "Morgen regent het."
+    ],
+    [
+     "Che cosa fai domani?",
+     "Wat doe je morgen?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hotel",
+  "titel": "Inchecken in het hotel",
+  "zinnen": [
+   [
+    "Buonasera, ho una prenotazione.",
+    "Goedenavond, ik heb een reservering."
+   ],
+   [
+    "Ecco il mio passaporto.",
+    "Hier is mijn paspoort."
+   ],
+   [
+    "La camera è al secondo piano.",
+    "De kamer is op de tweede verdieping."
+   ],
+   [
+    "La colazione è dalle sette alle dieci.",
+    "Het ontbijt is van zeven tot tien."
+   ],
+   [
+    "C'è anche una piscina.",
+    "Er is ook een zwembad."
+   ],
+   [
+    "Ecco la chiave, buon soggiorno!",
+    "Hier is de sleutel, prettig verblijf!"
+   ]
+  ],
+  "vraag": {
+   "vraag": "Op welke verdieping is de kamer?",
+   "goed": "De tweede",
+   "fout": [
+    "De eerste",
+    "De derde"
+   ]
+  },
+  "praten": {
+   "situatie": "Je checkt in bij een hotel. Noem je reservering, vraag naar het ontbijt en vraag of er wifi is.",
+   "rol": "de receptionist",
+   "zinnen": [
+    [
+     "Ho una prenotazione.",
+     "Ik heb een reservering."
+    ],
+    [
+     "A che ora è la colazione?",
+     "Hoe laat is het ontbijt?"
+    ],
+    [
+     "C'è il wifi?",
+     "Is er wifi?"
+    ],
+    [
+     "La doccia non funziona.",
+     "De douche doet het niet."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "dag",
+  "titel": "Een gewone dag",
+  "zinnen": [
+   [
+    "Mi sveglio alle sette e bevo un caffè.",
+    "Ik word om zeven uur wakker en drink een koffie."
+   ],
+   [
+    "Alle otto vado al lavoro in bicicletta.",
+    "Om acht uur ga ik op de fiets naar mijn werk."
+   ],
+   [
+    "A mezzogiorno mangio un panino.",
+    "Om twaalf uur eet ik een broodje."
+   ],
+   [
+    "Finisco di lavorare alle cinque.",
+    "Ik ben om vijf uur klaar met werken."
+   ],
+   [
+    "La sera cucino e guardo un film.",
+    "'s Avonds kook ik en kijk ik een film."
+   ],
+   [
+    "Vado a letto alle undici.",
+    "Ik ga om elf uur naar bed."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Hoe gaat deze persoon naar het werk?",
+   "goed": "Op de fiets",
+   "fout": [
+    "Met de auto",
+    "Met de bus"
+   ]
+  },
+  "praten": {
+   "situatie": "Je vertelt een vriend hoe je dag eruitziet: opstaan, werken, eten en slapen. Vraag ook naar zijn dag.",
+   "rol": "een Italiaanse vriend",
+   "zinnen": [
+    [
+     "Mi sveglio alle sette.",
+     "Ik word om zeven uur wakker."
+    ],
+    [
+     "Che lavoro fai?",
+     "Wat voor werk doe je?"
+    ],
+    [
+     "La sera sono stanco.",
+     "'s Avonds ben ik moe."
+    ],
+    [
+     "E tu, che fai la sera?",
+     "En jij, wat doe jij 's avonds?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "winkelen",
+  "titel": "Kleren kopen",
+  "zinnen": [
+   [
+    "Cerco una giacca nera.",
+    "Ik zoek een zwarte jas."
+   ],
+   [
+    "Che taglia porta?",
+    "Welke maat hebt u?"
+   ],
+   [
+    "Porto la quarantotto.",
+    "Ik heb maat achtenveertig."
+   ],
+   [
+    "Questa è bella, posso provarla?",
+    "Deze is mooi, mag ik hem passen?"
+   ],
+   [
+    "Certo, il camerino è a sinistra.",
+    "Natuurlijk, de paskamer is links."
+   ],
+   [
+    "Mi piace molto, la prendo!",
+    "Ik vind hem heel mooi, ik neem hem!"
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wat zoekt de klant?",
+   "goed": "Een zwarte jas",
+   "fout": [
+    "Een zwarte broek",
+    "Een blauw overhemd"
+   ]
+  },
+  "praten": {
+   "situatie": "Je zoekt kleding in een winkel. Noem wat je zoekt en je maat, vraag of je mag passen en betaal.",
+   "rol": "de verkoopster",
+   "zinnen": [
+    [
+     "Cerco una giacca.",
+     "Ik zoek een jas."
+    ],
+    [
+     "Posso provarla?",
+     "Mag ik hem passen?"
+    ],
+    [
+     "È troppo grande.",
+     "Hij is te groot."
+    ],
+    [
+     "Posso pagare con la carta?",
+     "Kan ik met de kaart betalen?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "apotheek",
+  "titel": "Bij de apotheek",
+  "zinnen": [
+   [
+    "Buongiorno, non mi sento bene.",
+    "Goedemorgen, ik voel me niet goed."
+   ],
+   [
+    "Ho mal di testa e un po' di febbre.",
+    "Ik heb hoofdpijn en een beetje koorts."
+   ],
+   [
+    "Da quanto tempo?",
+    "Sinds wanneer?"
+   ],
+   [
+    "Da ieri sera.",
+    "Sinds gisteravond."
+   ],
+   [
+    "Prenda questa medicina due volte al giorno.",
+    "Neem dit medicijn twee keer per dag."
+   ],
+   [
+    "E beva molta acqua!",
+    "En drink veel water!"
+   ]
+  ],
+  "vraag": {
+   "vraag": "Hoe vaak moet het medicijn per dag?",
+   "goed": "Twee keer",
+   "fout": [
+    "Eén keer",
+    "Drie keer"
+   ]
+  },
+  "praten": {
+   "situatie": "Je voelt je niet goed en gaat naar de apotheek. Vertel wat je hebt en vraag hoe je het medicijn moet nemen.",
+   "rol": "de apotheker",
+   "zinnen": [
+    [
+     "Non mi sento bene.",
+     "Ik voel me niet goed."
+    ],
+    [
+     "Ho mal di testa.",
+     "Ik heb hoofdpijn."
+    ],
+    [
+     "Quante volte al giorno?",
+     "Hoeveel keer per dag?"
+    ],
+    [
+     "Sono allergico a...",
+     "Ik ben allergisch voor..."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "strand",
+  "titel": "Naar het strand",
+  "zinnen": [
+   [
+    "Sabato andiamo al mare.",
+    "Zaterdag gaan we naar zee."
+   ],
+   [
+    "La spiaggia è piena di gente.",
+    "Het strand is vol mensen."
+   ],
+   [
+    "I bambini giocano con la palla.",
+    "De kinderen spelen met de bal."
+   ],
+   [
+    "Io nuoto e poi leggo un libro.",
+    "Ik zwem en daarna lees ik een boek."
+   ],
+   [
+    "L'acqua è calda e il cielo è blu.",
+    "Het water is warm en de lucht is blauw."
+   ],
+   [
+    "Che bella giornata!",
+    "Wat een mooie dag!"
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wat doen de kinderen?",
+   "goed": "Spelen met een bal",
+   "fout": [
+    "Zwemmen",
+    "Een boek lezen"
+   ]
+  },
+  "praten": {
+   "situatie": "Je huurt een parasol en ligbedden op het strand. Vraag wat het kost en waar de douche is.",
+   "rol": "de strandbeheerder",
+   "zinnen": [
+    [
+     "Vorrei un ombrellone.",
+     "Ik wil graag een parasol."
+    ],
+    [
+     "Quanto costa al giorno?",
+     "Hoeveel kost het per dag?"
+    ],
+    [
+     "Dov'è la doccia?",
+     "Waar is de douche?"
+    ],
+    [
+     "L'acqua è fredda?",
+     "Is het water koud?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "afspreken",
+  "titel": "Een afspraak maken",
+  "zinnen": [
+   [
+    "Ciao Anna, sei libera venerdì sera?",
+    "Hoi Anna, ben je vrijdagavond vrij?"
+   ],
+   [
+    "Venerdì non posso, lavoro.",
+    "Vrijdag kan ik niet, ik werk."
+   ],
+   [
+    "E sabato?",
+    "En zaterdag?"
+   ],
+   [
+    "Sabato va benissimo!",
+    "Zaterdag is prima!"
+   ],
+   [
+    "Andiamo al cinema alle otto?",
+    "Gaan we om acht uur naar de bioscoop?"
+   ],
+   [
+    "Perfetto, ci vediamo davanti al cinema.",
+    "Perfect, we zien elkaar voor de bioscoop."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wanneer spreken ze af?",
+   "goed": "Zaterdag",
+   "fout": [
+    "Vrijdag",
+    "Zondag"
+   ]
+  },
+  "praten": {
+   "situatie": "Je wilt met een vriendin afspreken. Stel een dag, tijd en plek voor. De eerste dag kan zij niet.",
+   "rol": "een vriendin",
+   "zinnen": [
+    [
+     "Sei libera sabato?",
+     "Ben je zaterdag vrij? (tegen een vrouw)"
+    ],
+    [
+     "Andiamo al cinema?",
+     "Gaan we naar de bioscoop?"
+    ],
+    [
+     "A che ora ci vediamo?",
+     "Hoe laat zien we elkaar?"
+    ],
+    [
+     "Mi dispiace, non posso.",
+     "Het spijt me, ik kan niet."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "huis",
+  "titel": "Je huis beschrijven",
+  "zinnen": [
+   [
+    "Abito in un appartamento al terzo piano.",
+    "Ik woon in een appartement op de derde verdieping."
+   ],
+   [
+    "Non c'è l'ascensore, quindi prendo le scale.",
+    "Er is geen lift, dus ik neem de trap."
+   ],
+   [
+    "La cucina è piccola ma moderna.",
+    "De keuken is klein maar modern."
+   ],
+   [
+    "Dal balcone vedo il fiume.",
+    "Vanaf het balkon zie ik de rivier."
+   ],
+   [
+    "Il mio posto preferito è il divano.",
+    "Mijn favoriete plek is de bank."
+   ],
+   [
+    "I vicini sono simpatici.",
+    "De buren zijn aardig."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wat zie je vanaf het balkon?",
+   "goed": "De rivier",
+   "fout": [
+    "De zee",
+    "Het park"
+   ]
+  },
+  "praten": {
+   "situatie": "Een Italiaanse kennis vraagt hoe je woont. Beschrijf je huis en vraag naar het zijne.",
+   "rol": "een kennis die graag over huizen praat",
+   "zinnen": [
+    [
+     "Abito in una casa piccola.",
+     "Ik woon in een klein huis."
+    ],
+    [
+     "Ci sono tre camere.",
+     "Er zijn drie kamers."
+    ],
+    [
+     "Hai un giardino?",
+     "Heb je een tuin?"
+    ],
+    [
+     "Mi piace il mio quartiere.",
+     "Ik vind mijn wijk leuk."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "hobby",
+  "titel": "Vrije tijd",
+  "zinnen": [
+   [
+    "Che cosa fai nel tempo libero?",
+    "Wat doe je in je vrije tijd?"
+   ],
+   [
+    "Mi piace correre e ascoltare la musica.",
+    "Ik hou van rennen en naar muziek luisteren."
+   ],
+   [
+    "Il martedì vado in palestra.",
+    "Op dinsdag ga ik naar de sportschool."
+   ],
+   [
+    "Mio marito preferisce il calcio.",
+    "Mijn man heeft liever voetbal."
+   ],
+   [
+    "Guarda tutte le partite della sua squadra.",
+    "Hij kijkt alle wedstrijden van zijn team."
+   ],
+   [
+    "A volte cuciniamo insieme.",
+    "Soms koken we samen."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wanneer gaat ze naar de sportschool?",
+   "goed": "Op dinsdag",
+   "fout": [
+    "Op zaterdag",
+    "Elke dag"
+   ]
+  },
+  "praten": {
+   "situatie": "Je praat met een collega over hobby's. Vertel wat je leuk vindt en vraag door.",
+   "rol": "een sportieve collega",
+   "zinnen": [
+    [
+     "Mi piace leggere.",
+     "Ik hou van lezen."
+    ],
+    [
+     "Non mi piace il calcio.",
+     "Ik hou niet van voetbal."
+    ],
+    [
+     "Che musica ascolti?",
+     "Naar wat voor muziek luister je?"
+    ],
+    [
+     "Quante volte alla settimana?",
+     "Hoeveel keer per week?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "supermarkt",
+  "titel": "In de supermarkt",
+  "zinnen": [
+   [
+    "Devo fare la spesa per la cena.",
+    "Ik moet boodschappen doen voor het avondeten."
+   ],
+   [
+    "Compro pasta, pomodori e formaggio.",
+    "Ik koop pasta, tomaten en kaas."
+   ],
+   [
+    "Non trovo le uova.",
+    "Ik kan de eieren niet vinden."
+   ],
+   [
+    "Scusi, dove sono le uova?",
+    "Pardon, waar zijn de eieren?"
+   ],
+   [
+    "Sono in fondo a destra, vicino al latte.",
+    "Ze zijn achterin rechts, bij de melk."
+   ],
+   [
+    "Alla cassa prendo anche un sacchetto.",
+    "Bij de kassa neem ik ook een tasje."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Waar liggen de eieren?",
+   "goed": "Bij de melk",
+   "fout": [
+    "Bij de kassa",
+    "Bij de kaas"
+   ]
+  },
+  "praten": {
+   "situatie": "Je zoekt producten in een supermarkt. Vraag waar iets ligt en reken af.",
+   "rol": "een medewerker van de supermarkt",
+   "zinnen": [
+    [
+     "Scusi, dove sono le uova?",
+     "Pardon, waar zijn de eieren?"
+    ],
+    [
+     "Cerco il latte.",
+     "Ik zoek de melk."
+    ],
+    [
+     "Vuole un sacchetto?",
+     "Wilt u een tasje?"
+    ],
+    [
+     "Pago in contanti.",
+     "Ik betaal contant."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "probleem",
+  "titel": "Een probleem oplossen",
+  "zinnen": [
+   [
+    "Buongiorno, c'è un problema con la camera.",
+    "Goedemorgen, er is een probleem met de kamer."
+   ],
+   [
+    "L'aria condizionata non funziona.",
+    "De airconditioning doet het niet."
+   ],
+   [
+    "E mancano due asciugamani.",
+    "En er ontbreken twee handdoeken."
+   ],
+   [
+    "Mi dispiace molto, signora.",
+    "Het spijt me zeer, mevrouw."
+   ],
+   [
+    "Le porto subito gli asciugamani.",
+    "Ik breng u meteen de handdoeken."
+   ],
+   [
+    "Possiamo anche cambiare camera.",
+    "We kunnen ook van kamer wisselen."
+   ],
+   [
+    "Grazie, è molto gentile.",
+    "Dank u, dat is heel vriendelijk."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wat werkt er niet?",
+   "goed": "De airconditioning",
+   "fout": [
+    "De douche",
+    "De lift"
+   ]
+  },
+  "praten": {
+   "situatie": "Er is iets mis in je hotelkamer. Leg het probleem uit en vraag om een oplossing.",
+   "rol": "de receptionist",
+   "zinnen": [
+    [
+     "C'è un problema.",
+     "Er is een probleem."
+    ],
+    [
+     "Non funziona.",
+     "Het werkt niet."
+    ],
+    [
+     "Manca un asciugamano.",
+     "Er ontbreekt een handdoek."
+    ],
+    [
+     "Può aiutarmi?",
+     "Kunt u me helpen?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "feest",
+  "titel": "Een verjaardag",
+  "zinnen": [
+   [
+    "Oggi è il compleanno di mia nonna.",
+    "Vandaag is mijn oma jarig."
+   ],
+   [
+    "Ha ottanta anni ma è ancora molto attiva.",
+    "Ze is tachtig jaar, maar nog heel actief."
+   ],
+   [
+    "Tutta la famiglia viene a pranzo.",
+    "De hele familie komt lunchen."
+   ],
+   [
+    "Io porto una torta al cioccolato.",
+    "Ik neem een chocoladetaart mee."
+   ],
+   [
+    "Mio cugino suona la chitarra.",
+    "Mijn neef speelt gitaar."
+   ],
+   [
+    "Alla fine cantiamo tutti insieme.",
+    "Aan het eind zingen we allemaal samen."
+   ],
+   [
+    "La nonna è felice e ride.",
+    "Oma is gelukkig en lacht."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Wat neemt de verteller mee?",
+   "goed": "Een taart",
+   "fout": [
+    "Een gitaar",
+    "Bloemen"
+   ]
+  },
+  "praten": {
+   "situatie": "Je bent op een verjaardag. Feliciteer de jarige, geef een cadeau en maak een praatje.",
+   "rol": "de jarige",
+   "zinnen": [
+    [
+     "Tanti auguri!",
+     "Gefeliciteerd!"
+    ],
+    [
+     "Questo è per te.",
+     "Dit is voor jou."
+    ],
+    [
+     "La torta è buonissima.",
+     "De taart is heerlijk."
+    ],
+    [
+     "Grazie per l'invito.",
+     "Bedankt voor de uitnodiging."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "gisteren",
+  "titel": "Wat deed je gisteren?",
+  "zinnen": [
+   [
+    "Ieri ho lavorato fino alle cinque.",
+    "Gisteren heb ik tot vijf uur gewerkt."
+   ],
+   [
+    "Poi sono andato al supermercato.",
+    "Daarna ben ik naar de supermarkt gegaan."
+   ],
+   [
+    "Ho comprato il pesce per la cena.",
+    "Ik heb vis gekocht voor het avondeten."
+   ],
+   [
+    "Ho cucinato con mia moglie.",
+    "Ik heb met mijn vrouw gekookt."
+   ],
+   [
+    "Abbiamo mangiato sul balcone.",
+    "We hebben op het balkon gegeten."
+   ],
+   [
+    "Dopo cena abbiamo guardato un film.",
+    "Na het eten hebben we een film gekeken."
+   ],
+   [
+    "Sono andato a letto tardi.",
+    "Ik ben laat naar bed gegaan."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Waar hebben ze gegeten?",
+   "goed": "Op het balkon",
+   "fout": [
+    "In de keuken",
+    "In een restaurant"
+   ]
+  },
+  "praten": {
+   "situatie": "Een vriend vraagt wat je gisteren hebt gedaan. Vertel het in korte zinnen en vraag het terug.",
+   "rol": "een vriend",
+   "zinnen": [
+    [
+     "Ieri ho lavorato.",
+     "Gisteren heb ik gewerkt."
+    ],
+    [
+     "Ho mangiato una pizza.",
+     "Ik heb een pizza gegeten."
+    ],
+    [
+     "Sono andato al mare.",
+     "Ik ben naar zee gegaan. (vrouw: andata)"
+    ],
+    [
+     "E tu, che cosa hai fatto?",
+     "En jij, wat heb je gedaan?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "telefoon",
+  "titel": "Telefonisch reserveren",
+  "zinnen": [
+   [
+    "Pronto, ristorante Da Gino.",
+    "Hallo, restaurant Da Gino."
+   ],
+   [
+    "Buonasera, vorrei prenotare un tavolo.",
+    "Goedenavond, ik wil graag een tafel reserveren."
+   ],
+   [
+    "Per quante persone?",
+    "Voor hoeveel personen?"
+   ],
+   [
+    "Per quattro, domani sera alle otto.",
+    "Voor vier, morgenavond om acht uur."
+   ],
+   [
+    "Alle otto è tutto pieno, va bene alle nove?",
+    "Om acht uur zit alles vol, is negen uur goed?"
+   ],
+   [
+    "Sì, va bene, mi chiamo De Vries.",
+    "Ja, dat is goed, ik heet De Vries."
+   ],
+   [
+    "Perfetto, a domani!",
+    "Perfect, tot morgen!"
+   ]
+  ],
+  "vraag": {
+   "vraag": "Hoe laat is de reservering?",
+   "goed": "Negen uur",
+   "fout": [
+    "Acht uur",
+    "Tien uur"
+   ]
+  },
+  "praten": {
+   "situatie": "Je belt een restaurant om te reserveren. Noem dag, tijd, aantal personen en je naam. De eerste tijd is vol.",
+   "rol": "de restauranteigenaar aan de telefoon",
+   "zinnen": [
+    [
+     "Vorrei prenotare un tavolo.",
+     "Ik wil graag een tafel reserveren."
+    ],
+    [
+     "Siamo in quattro.",
+     "We zijn met z'n vieren."
+    ],
+    [
+     "Per domani sera.",
+     "Voor morgenavond."
+    ],
+    [
+     "Va bene alle nove.",
+     "Negen uur is goed."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "vakantie",
+  "titel": "Je vakantie",
+  "zinnen": [
+   [
+    "L'estate scorsa siamo andati in Sicilia.",
+    "Afgelopen zomer zijn we naar Sicilië gegaan."
+   ],
+   [
+    "Abbiamo preso l'aereo e poi una macchina.",
+    "We hebben het vliegtuig genomen en daarna een auto."
+   ],
+   [
+    "Abbiamo dormito in un piccolo albergo.",
+    "We hebben in een klein hotel geslapen."
+   ],
+   [
+    "Ogni mattina abbiamo fatto colazione fuori.",
+    "Elke ochtend hebben we buiten ontbeten."
+   ],
+   [
+    "Ho visitato una chiesa antica.",
+    "Ik heb een oude kerk bezocht."
+   ],
+   [
+    "I bambini hanno nuotato ogni giorno.",
+    "De kinderen hebben elke dag gezwommen."
+   ],
+   [
+    "Il cibo era buonissimo.",
+    "Het eten was heerlijk."
+   ],
+   [
+    "Quest'anno vogliamo tornare!",
+    "Dit jaar willen we terug!"
+   ]
+  ],
+  "vraag": {
+   "vraag": "Hoe reisden ze eerst?",
+   "goed": "Met het vliegtuig",
+   "fout": [
+    "Met de trein",
+    "Met de boot"
+   ]
+  },
+  "praten": {
+   "situatie": "Je vertelt een collega over je laatste vakantie: waar, met wie en wat je deed.",
+   "rol": "een collega die een reis plant",
+   "zinnen": [
+    [
+     "Sono andato in Italia.",
+     "Ik ben naar Italië gegaan. (vrouw: andata)"
+    ],
+    [
+     "Abbiamo visitato Roma.",
+     "We hebben Rome bezocht."
+    ],
+    [
+     "Il tempo era bello.",
+     "Het weer was mooi."
+    ],
+    [
+     "Dove vai quest'anno?",
+     "Waar ga je dit jaar heen?"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "verloren",
+  "titel": "Iets kwijt",
+  "zinnen": [
+   [
+    "Ieri ho perso la mia borsa.",
+    "Gisteren ben ik mijn tas kwijtgeraakt."
+   ],
+   [
+    "Penso di averla lasciata in autobus.",
+    "Ik denk dat ik hem in de bus heb laten liggen."
+   ],
+   [
+    "È una borsa piccola e marrone.",
+    "Het is een kleine, bruine tas."
+   ],
+   [
+    "Dentro ci sono le chiavi e il portafoglio.",
+    "De sleutels en de portemonnee zitten erin."
+   ],
+   [
+    "Ho chiamato la compagnia degli autobus.",
+    "Ik heb de busmaatschappij gebeld."
+   ],
+   [
+    "Una signora ha trovato la borsa.",
+    "Een mevrouw heeft de tas gevonden."
+   ],
+   [
+    "Che fortuna!",
+    "Wat een geluk!"
+   ],
+   [
+    "Oggi vado a prenderla.",
+    "Vandaag ga ik hem ophalen."
+   ]
+  ],
+  "vraag": {
+   "vraag": "Waar heeft de verteller de tas laten liggen?",
+   "goed": "In de bus",
+   "fout": [
+    "In de trein",
+    "In een bar"
+   ]
+  },
+  "praten": {
+   "situatie": "Je bent je tas kwijt en gaat naar het loket voor gevonden voorwerpen. Beschrijf de tas en waar je hem verloor.",
+   "rol": "de medewerker van gevonden voorwerpen",
+   "zinnen": [
+    [
+     "Ho perso la mia borsa.",
+     "Ik ben mijn tas kwijt."
+    ],
+    [
+     "È piccola e nera.",
+     "Hij is klein en zwart."
+    ],
+    [
+     "Dentro c'è il mio passaporto.",
+     "Mijn paspoort zit erin."
+    ],
+    [
+     "Questo è il mio numero.",
+     "Dit is mijn nummer."
+    ]
+   ]
+  }
+ }
+]

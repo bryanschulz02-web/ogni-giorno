@@ -1,0 +1,1708 @@
+[
+ {
+  "id": "essere-avere",
+  "titel": "Essere en avere",
+  "uitleg": [
+   "Essere is 'zijn', avere is 'hebben'. Je laat io, tu enzovoort meestal weg: de vorm zegt al wie het is.",
+   "Let op: honger, dorst en leeftijd gaan met avere. Ho fame, ho trenta anni."
+  ],
+  "tabel": [
+   [
+    "",
+    "essere",
+    "avere"
+   ],
+   [
+    "io",
+    "sono",
+    "ho"
+   ],
+   [
+    "tu",
+    "sei",
+    "hai"
+   ],
+   [
+    "lui, lei, u",
+    "è",
+    "ha"
+   ],
+   [
+    "noi",
+    "siamo",
+    "abbiamo"
+   ],
+   [
+    "voi",
+    "siete",
+    "avete"
+   ],
+   [
+    "loro",
+    "sono",
+    "hanno"
+   ]
+  ],
+  "voorbeelden": [
+   [
+    "Sono olandese.",
+    "Ik ben Nederlands."
+   ],
+   [
+    "Hai fame?",
+    "Heb je honger?"
+   ],
+   [
+    "Siamo in vacanza.",
+    "We zijn op vakantie."
+   ]
+  ],
+  "oefeningen": [
+   [
+    {
+     "zin": "Io ___ olandese.",
+     "goed": "sono",
+     "fout": [
+      "ho",
+      "è"
+     ],
+     "nl": "Ik ben Nederlands."
+    },
+    {
+     "zin": "Tu ___ stanco?",
+     "goed": "sei",
+     "fout": [
+      "hai",
+      "è"
+     ],
+     "nl": "Ben je moe?"
+    },
+    {
+     "zin": "Maria ___ gentile.",
+     "goed": "è",
+     "fout": [
+      "ha",
+      "sei"
+     ],
+     "nl": "Maria is aardig."
+    },
+    {
+     "zin": "Noi ___ una domanda.",
+     "goed": "abbiamo",
+     "fout": [
+      "siamo",
+      "avete"
+     ],
+     "nl": "We hebben een vraag."
+    },
+    {
+     "zin": "Io ___ fame.",
+     "goed": "ho",
+     "fout": [
+      "sono",
+      "ha"
+     ],
+     "nl": "Ik heb honger."
+    },
+    {
+     "zin": "Loro ___ un figlio.",
+     "goed": "hanno",
+     "fout": [
+      "sono",
+      "avete"
+     ],
+     "nl": "Zij hebben een zoon."
+    },
+    {
+     "zin": "Voi ___ pronti?",
+     "goed": "siete",
+     "fout": [
+      "avete",
+      "siamo"
+     ],
+     "nl": "Zijn jullie klaar?"
+    },
+    {
+     "zin": "Lui ___ una macchina.",
+     "goed": "ha",
+     "fout": [
+      "è",
+      "ho"
+     ],
+     "nl": "Hij heeft een auto."
+    }
+   ],
+   [
+    {
+     "zin": "Marco ___ trenta anni.",
+     "goed": "ha",
+     "fout": [
+      "è",
+      "hai"
+     ],
+     "nl": "Marco is dertig jaar."
+    },
+    {
+     "zin": "Noi ___ italiani.",
+     "goed": "siamo",
+     "fout": [
+      "abbiamo",
+      "sono"
+     ],
+     "nl": "Wij zijn Italiaans."
+    },
+    {
+     "zin": "Tu ___ sete?",
+     "goed": "hai",
+     "fout": [
+      "sei",
+      "ha"
+     ],
+     "nl": "Heb je dorst?"
+    },
+    {
+     "zin": "La camera ___ piccola.",
+     "goed": "è",
+     "fout": [
+      "ha",
+      "sono"
+     ],
+     "nl": "De kamer is klein."
+    },
+    {
+     "zin": "Voi ___ una prenotazione?",
+     "goed": "avete",
+     "fout": [
+      "siete",
+      "abbiamo"
+     ],
+     "nl": "Hebben jullie een reservering?"
+    },
+    {
+     "zin": "Le scarpe ___ nuove.",
+     "goed": "sono",
+     "fout": [
+      "hanno",
+      "è"
+     ],
+     "nl": "De schoenen zijn nieuw."
+    },
+    {
+     "zin": "Io ___ sonno.",
+     "goed": "ho",
+     "fout": [
+      "sono",
+      "hai"
+     ],
+     "nl": "Ik heb slaap."
+    },
+    {
+     "zin": "Io ___ in ritardo.",
+     "goed": "sono",
+     "fout": [
+      "ho",
+      "sei"
+     ],
+     "nl": "Ik ben te laat."
+    }
+   ]
+  ]
+ },
+ {
+  "id": "lidwoorden",
+  "titel": "De lidwoorden",
+  "uitleg": [
+   "Woorden op -o zijn meestal mannelijk (il), woorden op -a meestal vrouwelijk (la). Bij -e moet je het leren.",
+   "Lo gebruik je vóór s + medeklinker en z: lo zucchero. Vóór een klinker wordt het l'.",
+   "Een is un, uno (lo-woorden), una of un' (vrouwelijk vóór een klinker)."
+  ],
+  "tabel": [
+   [
+    "",
+    "enkelvoud",
+    "meervoud"
+   ],
+   [
+    "mannelijk",
+    "il libro",
+    "i libri"
+   ],
+   [
+    "m. vóór s+, z",
+    "lo zio",
+    "gli zii"
+   ],
+   [
+    "m. vóór klinker",
+    "l'amico",
+    "gli amici"
+   ],
+   [
+    "vrouwelijk",
+    "la casa",
+    "le case"
+   ],
+   [
+    "v. vóór klinker",
+    "l'amica",
+    "le amiche"
+   ]
+  ],
+  "voorbeelden": [
+   [
+    "Il pane e la frutta.",
+    "Het brood en het fruit."
+   ],
+   [
+    "Lo zucchero è finito.",
+    "De suiker is op."
+   ],
+   [
+    "Gli amici arrivano.",
+    "De vrienden komen."
+   ]
+  ],
+  "oefeningen": [
+   [
+    {
+     "zin": "___ treno è in ritardo.",
+     "goed": "Il",
+     "fout": [
+      "Lo",
+      "La"
+     ],
+     "nl": "De trein heeft vertraging."
+    },
+    {
+     "zin": "___ stazione è vicina.",
+     "goed": "La",
+     "fout": [
+      "Il",
+      "L'"
+     ],
+     "nl": "Het station is dichtbij."
+    },
+    {
+     "zin": "___ zucchero è finito.",
+     "goed": "Lo",
+     "fout": [
+      "Il",
+      "La"
+     ],
+     "nl": "De suiker is op."
+    },
+    {
+     "zin": "___ acqua è fredda.",
+     "goed": "L'",
+     "fout": [
+      "La",
+      "Lo"
+     ],
+     "nl": "Het water is koud."
+    },
+    {
+     "zin": "Vorrei ___ caffè.",
+     "goed": "un",
+     "fout": [
+      "una",
+      "uno"
+     ],
+     "nl": "Ik wil graag een koffie."
+    },
+    {
+     "zin": "Prendo ___ birra.",
+     "goed": "una",
+     "fout": [
+      "un",
+      "un'"
+     ],
+     "nl": "Ik neem een bier."
+    },
+    {
+     "zin": "___ libri sono nuovi.",
+     "goed": "I",
+     "fout": [
+      "Gli",
+      "Le"
+     ],
+     "nl": "De boeken zijn nieuw."
+    },
+    {
+     "zin": "___ scarpe sono comode.",
+     "goed": "Le",
+     "fout": [
+      "I",
+      "Gli"
+     ],
+     "nl": "De schoenen zitten lekker."
+    }
+   ],
+   [
+    {
+     "zin": "___ studente studia.",
+     "goed": "Lo",
+     "fout": [
+      "Il",
+      "L'"
+     ],
+     "nl": "De student studeert."
+    },
+    {
+     "zin": "___ amici sono qui.",
+     "goed": "Gli",
+     "fout": [
+      "I",
+      "Le"
+     ],
+     "nl": "De vrienden zijn hier."
+    },
+    {
+     "zin": "___ chiave è rotta.",
+     "goed": "La",
+     "fout": [
+      "Il",
+      "Lo"
+     ],
+     "nl": "De sleutel is kapot."
+    },
+    {
+     "zin": "Ho ___ zaino.",
+     "goed": "uno",
+     "fout": [
+      "un",
+      "una"
+     ],
+     "nl": "Ik heb een rugzak."
+    },
+    {
+     "zin": "Ho ___ idea.",
+     "goed": "un'",
+     "fout": [
+      "un",
+      "uno"
+     ],
+     "nl": "Ik heb een idee."
+    },
+    {
+     "zin": "___ problema è grande.",
+     "goed": "Il",
+     "fout": [
+      "La",
+      "Lo"
+     ],
+     "nl": "Het probleem is groot."
+    },
+    {
+     "zin": "___ bambini giocano.",
+     "goed": "I",
+     "fout": [
+      "Gli",
+      "Le"
+     ],
+     "nl": "De kinderen spelen."
+    },
+    {
+     "zin": "___ mano è fredda.",
+     "goed": "La",
+     "fout": [
+      "Il",
+      "Lo"
+     ],
+     "nl": "De hand is koud."
+    }
+   ]
+  ]
+ },
+ {
+  "id": "tegenwoordige-tijd",
+  "titel": "De tegenwoordige tijd",
+  "uitleg": [
+   "Haal -are, -ere of -ire van het werkwoord af en plak de uitgang eraan.",
+   "Sommige werkwoorden op -ire krijgen -isc-: capisco, preferisco, finisco.",
+   "Onregelmatig en heel nuttig: vado (ik ga), faccio (ik doe), vengo (ik kom)."
+  ],
+  "tabel": [
+   [
+    "",
+    "parlare",
+    "prendere",
+    "dormire"
+   ],
+   [
+    "io",
+    "parlo",
+    "prendo",
+    "dormo"
+   ],
+   [
+    "tu",
+    "parli",
+    "prendi",
+    "dormi"
+   ],
+   [
+    "lui, lei, u",
+    "parla",
+    "prende",
+    "dorme"
+   ],
+   [
+    "noi",
+    "parliamo",
+    "prendiamo",
+    "dormiamo"
+   ],
+   [
+    "voi",
+    "parlate",
+    "prendete",
+    "dormite"
+   ],
+   [
+    "loro",
+    "parlano",
+    "prendono",
+    "dormono"
+   ]
+  ],
+  "voorbeelden": [
+   [
+    "Parlo un po' di italiano.",
+    "Ik spreek een beetje Italiaans."
+   ],
+   [
+    "Prendiamo il treno.",
+    "We nemen de trein."
+   ],
+   [
+    "Non capisco.",
+    "Ik begrijp het niet."
+   ]
+  ],
+  "oefeningen": [
+   [
+    {
+     "zin": "Io ___ in un ufficio. (lavorare)",
+     "goed": "lavoro",
+     "fout": [
+      "lavora",
+      "lavori"
+     ],
+     "nl": "Ik werk op een kantoor."
+    },
+    {
+     "zin": "Tu ___ inglese? (parlare)",
+     "goed": "parli",
+     "fout": [
+      "parla",
+      "parlo"
+     ],
+     "nl": "Spreek je Engels?"
+    },
+    {
+     "zin": "Lei ___ a Roma. (abitare)",
+     "goed": "abita",
+     "fout": [
+      "abiti",
+      "abitano"
+     ],
+     "nl": "Zij woont in Rome."
+    },
+    {
+     "zin": "Noi ___ il treno. (prendere)",
+     "goed": "prendiamo",
+     "fout": [
+      "prendete",
+      "prendono"
+     ],
+     "nl": "We nemen de trein."
+    },
+    {
+     "zin": "Loro ___ molto. (dormire)",
+     "goed": "dormono",
+     "fout": [
+      "dormite",
+      "dorme"
+     ],
+     "nl": "Zij slapen veel."
+    },
+    {
+     "zin": "Io non ___. (capire)",
+     "goed": "capisco",
+     "fout": [
+      "capo",
+      "capisce"
+     ],
+     "nl": "Ik begrijp het niet."
+    },
+    {
+     "zin": "Voi ___ la pizza? (mangiare)",
+     "goed": "mangiate",
+     "fout": [
+      "mangiamo",
+      "mangiano"
+     ],
+     "nl": "Eten jullie de pizza?"
+    },
+    {
+     "zin": "Io ___ a casa. (andare)",
+     "goed": "vado",
+     "fout": [
+      "vai",
+      "ando"
+     ],
+     "nl": "Ik ga naar huis."
+    }
+   ],
+   [
+    {
+     "zin": "Io ___ un libro. (leggere)",
+     "goed": "leggo",
+     "fout": [
+      "legge",
+      "leggi"
+     ],
+     "nl": "Ik lees een boek."
+    },
+    {
+     "zin": "Noi ___ vino. (bere)",
+     "goed": "beviamo",
+     "fout": [
+      "bevono",
+      "bevete"
+     ],
+     "nl": "We drinken wijn."
+    },
+    {
+     "zin": "Il negozio ___ alle otto. (chiudere)",
+     "goed": "chiude",
+     "fout": [
+      "chiudi",
+      "chiudo"
+     ],
+     "nl": "De winkel sluit om acht uur."
+    },
+    {
+     "zin": "Tu ___ il tè? (preferire)",
+     "goed": "preferisci",
+     "fout": [
+      "preferi",
+      "preferisce"
+     ],
+     "nl": "Heb je liever thee?"
+    },
+    {
+     "zin": "Loro ___ la cena. (preparare)",
+     "goed": "preparano",
+     "fout": [
+      "prepara",
+      "preparate"
+     ],
+     "nl": "Zij maken het avondeten klaar."
+    },
+    {
+     "zin": "Che cosa ___ tu? (fare)",
+     "goed": "fai",
+     "fout": [
+      "fa",
+      "faccio"
+     ],
+     "nl": "Wat doe jij?"
+    },
+    {
+     "zin": "Marco ___ domani. (partire)",
+     "goed": "parte",
+     "fout": [
+      "parti",
+      "partono"
+     ],
+     "nl": "Marco vertrekt morgen."
+    },
+    {
+     "zin": "Io ___ con voi. (venire)",
+     "goed": "vengo",
+     "fout": [
+      "viene",
+      "vieni"
+     ],
+     "nl": "Ik kom met jullie mee."
+    }
+   ]
+  ]
+ },
+ {
+  "id": "vraagzinnen",
+  "titel": "Vragen stellen",
+  "uitleg": [
+   "Een ja/nee-vraag is een gewone zin met een vragende toon: Parli inglese? Je draait niets om.",
+   "Een vraagwoord staat vooraan: Dove abiti? Quando parti?",
+   "Quanto past zich aan: quanto tempo, quanta acqua, quanti anni, quante mele."
+  ],
+  "tabel": [
+   [
+    "vraagwoord",
+    "betekenis"
+   ],
+   [
+    "chi",
+    "wie"
+   ],
+   [
+    "che cosa",
+    "wat"
+   ],
+   [
+    "dove",
+    "waar"
+   ],
+   [
+    "quando",
+    "wanneer"
+   ],
+   [
+    "come",
+    "hoe"
+   ],
+   [
+    "perché",
+    "waarom"
+   ],
+   [
+    "quanto",
+    "hoeveel"
+   ],
+   [
+    "quale",
+    "welke"
+   ]
+  ],
+  "voorbeelden": [
+   [
+    "Dove abiti?",
+    "Waar woon je?"
+   ],
+   [
+    "Quanto costa?",
+    "Hoeveel kost het?"
+   ],
+   [
+    "Hai tempo?",
+    "Heb je tijd?"
+   ]
+  ],
+  "oefeningen": [
+   [
+    {
+     "zin": "___ abiti? A Roma.",
+     "goed": "Dove",
+     "fout": [
+      "Quando",
+      "Chi"
+     ],
+     "nl": "Waar woon je? In Rome."
+    },
+    {
+     "zin": "___ costa? Dieci euro.",
+     "goed": "Quanto",
+     "fout": [
+      "Come",
+      "Quale"
+     ],
+     "nl": "Hoeveel kost het? Tien euro."
+    },
+    {
+     "zin": "___ parti? Domani.",
+     "goed": "Quando",
+     "fout": [
+      "Dove",
+      "Che cosa"
+     ],
+     "nl": "Wanneer vertrek je? Morgen."
+    },
+    {
+     "zin": "___ è quella signora? È Anna.",
+     "goed": "Chi",
+     "fout": [
+      "Che cosa",
+      "Come"
+     ],
+     "nl": "Wie is die mevrouw? Dat is Anna."
+    },
+    {
+     "zin": "___ stai? Bene, grazie.",
+     "goed": "Come",
+     "fout": [
+      "Quanto",
+      "Dove"
+     ],
+     "nl": "Hoe gaat het? Goed, dank je."
+    },
+    {
+     "zin": "___ mangi? Una mela.",
+     "goed": "Che cosa",
+     "fout": [
+      "Chi",
+      "Quando"
+     ],
+     "nl": "Wat eet je? Een appel."
+    },
+    {
+     "zin": "___ non vieni? Sono stanco.",
+     "goed": "Perché",
+     "fout": [
+      "Quale",
+      "Dove"
+     ],
+     "nl": "Waarom kom je niet? Ik ben moe."
+    },
+    {
+     "zin": "___ treno prendi? Quello delle dieci.",
+     "goed": "Quale",
+     "fout": [
+      "Quanto",
+      "Chi"
+     ],
+     "nl": "Welke trein neem je? Die van tien uur."
+    }
+   ],
+   [
+    {
+     "zin": "___ anni hai?",
+     "goed": "Quanti",
+     "fout": [
+      "Quanto",
+      "Quante"
+     ],
+     "nl": "Hoe oud ben je?"
+    },
+    {
+     "zin": "___ mele vuole?",
+     "goed": "Quante",
+     "fout": [
+      "Quanti",
+      "Quanta"
+     ],
+     "nl": "Hoeveel appels wilt u?"
+    },
+    {
+     "zin": "___ ti chiami?",
+     "goed": "Come",
+     "fout": [
+      "Chi",
+      "Che cosa"
+     ],
+     "nl": "Hoe heet je?"
+    },
+    {
+     "zin": "A ___ ora apre?",
+     "goed": "che",
+     "fout": [
+      "quanto",
+      "dove"
+     ],
+     "nl": "Hoe laat gaat het open?"
+    },
+    {
+     "zin": "Di ___ sei?",
+     "goed": "dove",
+     "fout": [
+      "come",
+      "chi"
+     ],
+     "nl": "Waar kom je vandaan?"
+    },
+    {
+     "zin": "Da ___ binario parte?",
+     "goed": "quale",
+     "fout": [
+      "quanto",
+      "come"
+     ],
+     "nl": "Van welk spoor vertrekt hij?"
+    },
+    {
+     "zin": "Con ___ vai al mare?",
+     "goed": "chi",
+     "fout": [
+      "dove",
+      "quando"
+     ],
+     "nl": "Met wie ga je naar zee?"
+    },
+    {
+     "zin": "___ tempo ci vuole?",
+     "goed": "Quanto",
+     "fout": [
+      "Quanta",
+      "Quale"
+     ],
+     "nl": "Hoeveel tijd kost het?"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "passato-prossimo",
+  "titel": "Vertellen wat er gebeurd is",
+  "uitleg": [
+   "Je gebruikt avere of essere plus een voltooid deelwoord: ho mangiato, sono andato.",
+   "-are wordt -ato, -ere wordt -uto, -ire wordt -ito. Onregelmatig: fatto (gedaan), preso (genomen), visto (gezien).",
+   "Bij beweging en verandering gebruik je essere. Het deelwoord past zich dan aan: Marco è andato, Anna è andata."
+  ],
+  "tabel": [
+   [
+    "",
+    "met avere",
+    "met essere"
+   ],
+   [
+    "io",
+    "ho mangiato",
+    "sono andato/a"
+   ],
+   [
+    "tu",
+    "hai mangiato",
+    "sei andato/a"
+   ],
+   [
+    "lui, lei, u",
+    "ha mangiato",
+    "è andato/a"
+   ],
+   [
+    "noi",
+    "abbiamo mangiato",
+    "siamo andati/e"
+   ],
+   [
+    "voi",
+    "avete mangiato",
+    "siete andati/e"
+   ],
+   [
+    "loro",
+    "hanno mangiato",
+    "sono andati/e"
+   ]
+  ],
+  "voorbeelden": [
+   [
+    "Ho mangiato una pizza.",
+    "Ik heb een pizza gegeten."
+   ],
+   [
+    "Anna è andata a casa.",
+    "Anna is naar huis gegaan."
+   ],
+   [
+    "Che cosa hai fatto?",
+    "Wat heb je gedaan?"
+   ]
+  ],
+  "oefeningen": [
+   [
+    {
+     "zin": "Ieri ___ mangiato una pizza. (io)",
+     "goed": "ho",
+     "fout": [
+      "sono",
+      "ha"
+     ],
+     "nl": "Gisteren heb ik een pizza gegeten."
+    },
+    {
+     "zin": "Marco ___ andato al mare.",
+     "goed": "è",
+     "fout": [
+      "ha",
+      "sono"
+     ],
+     "nl": "Marco is naar zee gegaan."
+    },
+    {
+     "zin": "Noi ___ comprato il pane.",
+     "goed": "abbiamo",
+     "fout": [
+      "siamo",
+      "avete"
+     ],
+     "nl": "We hebben het brood gekocht."
+    },
+    {
+     "zin": "Ho ___ male. (dormire)",
+     "goed": "dormito",
+     "fout": [
+      "dormuto",
+      "dormato"
+     ],
+     "nl": "Ik heb slecht geslapen."
+    },
+    {
+     "zin": "Anna è ___ a casa. (tornare)",
+     "goed": "tornata",
+     "fout": [
+      "tornato",
+      "tornati"
+     ],
+     "nl": "Anna is naar huis teruggegaan."
+    },
+    {
+     "zin": "Che cosa hai ___? (fare)",
+     "goed": "fatto",
+     "fout": [
+      "fato",
+      "faciuto"
+     ],
+     "nl": "Wat heb je gedaan?"
+    },
+    {
+     "zin": "Loro ___ arrivati tardi.",
+     "goed": "sono",
+     "fout": [
+      "hanno",
+      "siete"
+     ],
+     "nl": "Zij zijn laat aangekomen."
+    },
+    {
+     "zin": "Ho ___ il treno. (prendere)",
+     "goed": "preso",
+     "fout": [
+      "prenduto",
+      "presa"
+     ],
+     "nl": "Ik heb de trein genomen."
+    }
+   ],
+   [
+    {
+     "zin": "Abbiamo ___ un film. (vedere)",
+     "goed": "visto",
+     "fout": [
+      "veduta",
+      "vedito"
+     ],
+     "nl": "We hebben een film gezien."
+    },
+    {
+     "zin": "Lucia ___ partita ieri.",
+     "goed": "è",
+     "fout": [
+      "ha",
+      "sono"
+     ],
+     "nl": "Lucia is gisteren vertrokken."
+    },
+    {
+     "zin": "Tu ___ capito?",
+     "goed": "hai",
+     "fout": [
+      "sei",
+      "ha"
+     ],
+     "nl": "Heb je het begrepen?"
+    },
+    {
+     "zin": "Voi ___ lavorato molto.",
+     "goed": "avete",
+     "fout": [
+      "siete",
+      "abbiamo"
+     ],
+     "nl": "Jullie hebben veel gewerkt."
+    },
+    {
+     "zin": "Ho ___ le chiavi. (perdere)",
+     "goed": "perso",
+     "fout": [
+      "perdato",
+      "persa"
+     ],
+     "nl": "Ik ben de sleutels kwijtgeraakt."
+    },
+    {
+     "zin": "Le ragazze sono ___. (uscire)",
+     "goed": "uscite",
+     "fout": [
+      "usciti",
+      "uscita"
+     ],
+     "nl": "De meisjes zijn uitgegaan."
+    },
+    {
+     "zin": "Ho ___ un caffè. (bere)",
+     "goed": "bevuto",
+     "fout": [
+      "beruto",
+      "bevato"
+     ],
+     "nl": "Ik heb een koffie gedronken."
+    },
+    {
+     "zin": "I ragazzi sono ___ al bar. (andare)",
+     "goed": "andati",
+     "fout": [
+      "andate",
+      "andato"
+     ],
+     "nl": "De jongens zijn naar de bar gegaan."
+    }
+   ]
+  ]
+ },
+ {
+  "id": "modale-werkwoorden",
+  "titel": "Kunnen, willen, moeten",
+  "uitleg": [
+   "Na potere, volere en dovere komt het hele werkwoord: posso pagare, devo andare.",
+   "Beleefd vragen doe je met vorrei (ik zou graag willen) of può (kunt u)."
+  ],
+  "tabel": [
+   [
+    "",
+    "potere",
+    "volere",
+    "dovere"
+   ],
+   [
+    "io",
+    "posso",
+    "voglio",
+    "devo"
+   ],
+   [
+    "tu",
+    "puoi",
+    "vuoi",
+    "devi"
+   ],
+   [
+    "lui, lei, u",
+    "può",
+    "vuole",
+    "deve"
+   ],
+   [
+    "noi",
+    "possiamo",
+    "vogliamo",
+    "dobbiamo"
+   ],
+   [
+    "voi",
+    "potete",
+    "volete",
+    "dovete"
+   ],
+   [
+    "loro",
+    "possono",
+    "vogliono",
+    "devono"
+   ]
+  ],
+  "voorbeelden": [
+   [
+    "Posso pagare?",
+    "Mag ik betalen?"
+   ],
+   [
+    "Vuoi un gelato?",
+    "Wil je een ijsje?"
+   ],
+   [
+    "Dobbiamo andare.",
+    "We moeten gaan."
+   ]
+  ],
+  "oefeningen": [
+   [
+    {
+     "zin": "Io ___ andare a casa. (dovere)",
+     "goed": "devo",
+     "fout": [
+      "deve",
+      "devi"
+     ],
+     "nl": "Ik moet naar huis gaan."
+    },
+    {
+     "zin": "Lei ___ ripetere? (potere)",
+     "goed": "può",
+     "fout": [
+      "puoi",
+      "posso"
+     ],
+     "nl": "Kunt u dat herhalen?"
+    },
+    {
+     "zin": "Tu ___ un caffè? (volere)",
+     "goed": "vuoi",
+     "fout": [
+      "vuole",
+      "voglio"
+     ],
+     "nl": "Wil je een koffie?"
+    },
+    {
+     "zin": "Noi ___ prenotare. (volere)",
+     "goed": "vogliamo",
+     "fout": [
+      "volete",
+      "vogliono"
+     ],
+     "nl": "We willen reserveren."
+    },
+    {
+     "zin": "Loro non ___ venire. (potere)",
+     "goed": "possono",
+     "fout": [
+      "potete",
+      "può"
+     ],
+     "nl": "Zij kunnen niet komen."
+    },
+    {
+     "zin": "Voi ___ aspettare qui. (dovere)",
+     "goed": "dovete",
+     "fout": [
+      "dobbiamo",
+      "devono"
+     ],
+     "nl": "Jullie moeten hier wachten."
+    },
+    {
+     "zin": "Posso ___ con la carta?",
+     "goed": "pagare",
+     "fout": [
+      "pago",
+      "pagato"
+     ],
+     "nl": "Kan ik met de kaart betalen?"
+    },
+    {
+     "zin": "Io ___ un tavolo per due. (beleefd)",
+     "goed": "vorrei",
+     "fout": [
+      "vuole",
+      "voglia"
+     ],
+     "nl": "Ik wil graag een tafel voor twee."
+    }
+   ],
+   [
+    {
+     "zin": "Noi ___ prendere il treno. (dovere)",
+     "goed": "dobbiamo",
+     "fout": [
+      "dovete",
+      "devono"
+     ],
+     "nl": "We moeten de trein nemen."
+    },
+    {
+     "zin": "Anna ___ dormire. (volere)",
+     "goed": "vuole",
+     "fout": [
+      "vuoi",
+      "vogliono"
+     ],
+     "nl": "Anna wil slapen."
+    },
+    {
+     "zin": "Io non ___ mangiare noci. (potere)",
+     "goed": "posso",
+     "fout": [
+      "può",
+      "puoi"
+     ],
+     "nl": "Ik kan geen noten eten."
+    },
+    {
+     "zin": "Tu ___ studiare di più. (dovere)",
+     "goed": "devi",
+     "fout": [
+      "deve",
+      "devo"
+     ],
+     "nl": "Je moet meer studeren."
+    },
+    {
+     "zin": "Voi ___ entrare. (potere)",
+     "goed": "potete",
+     "fout": [
+      "possiamo",
+      "possono"
+     ],
+     "nl": "Jullie mogen binnenkomen."
+    },
+    {
+     "zin": "Loro ___ una camera. (volere)",
+     "goed": "vogliono",
+     "fout": [
+      "volete",
+      "vogliamo"
+     ],
+     "nl": "Zij willen een kamer."
+    },
+    {
+     "zin": "Mi ___ aiutare, signora?",
+     "goed": "può",
+     "fout": [
+      "puoi",
+      "posso"
+     ],
+     "nl": "Kunt u me helpen, mevrouw?"
+    },
+    {
+     "zin": "Devo ___ il biglietto.",
+     "goed": "comprare",
+     "fout": [
+      "compro",
+      "comprato"
+     ],
+     "nl": "Ik moet het kaartje kopen."
+    }
+   ]
+  ]
+ },
+ {
+  "id": "voorzetsels",
+  "titel": "Voorzetsels met lidwoord",
+  "uitleg": [
+   "A, da, di, in en su smelten samen met het lidwoord: a + il = al, di + la = della, in + il = nel.",
+   "Naar een stad gebruik je a: vado a Roma. Naar een land in: vado in Italia. Naar een persoon da: vado dal dottore."
+  ],
+  "tabel": [
+   [
+    "",
+    "il",
+    "la",
+    "l'",
+    "i",
+    "le"
+   ],
+   [
+    "a",
+    "al",
+    "alla",
+    "all'",
+    "ai",
+    "alle"
+   ],
+   [
+    "da",
+    "dal",
+    "dalla",
+    "dall'",
+    "dai",
+    "dalle"
+   ],
+   [
+    "di",
+    "del",
+    "della",
+    "dell'",
+    "dei",
+    "delle"
+   ],
+   [
+    "in",
+    "nel",
+    "nella",
+    "nell'",
+    "nei",
+    "nelle"
+   ],
+   [
+    "su",
+    "sul",
+    "sulla",
+    "sull'",
+    "sui",
+    "sulle"
+   ]
+  ],
+  "voorbeelden": [
+   [
+    "Vado al mercato.",
+    "Ik ga naar de markt."
+   ],
+   [
+    "Il libro è sul tavolo.",
+    "Het boek ligt op de tafel."
+   ],
+   [
+    "Il bar apre alle otto.",
+    "De bar gaat om acht uur open."
+   ]
+  ],
+  "oefeningen": [
+   [
+    {
+     "zin": "Vado ___ mercato.",
+     "goed": "al",
+     "fout": [
+      "alla",
+      "nel"
+     ],
+     "nl": "Ik ga naar de markt."
+    },
+    {
+     "zin": "Il libro è ___ tavolo.",
+     "goed": "sul",
+     "fout": [
+      "sulla",
+      "al"
+     ],
+     "nl": "Het boek ligt op de tafel."
+    },
+    {
+     "zin": "Il latte è ___ frigorifero.",
+     "goed": "nel",
+     "fout": [
+      "nella",
+      "sul"
+     ],
+     "nl": "De melk staat in de koelkast."
+    },
+    {
+     "zin": "La chiave ___ camera.",
+     "goed": "della",
+     "fout": [
+      "del",
+      "dalla"
+     ],
+     "nl": "De sleutel van de kamer."
+    },
+    {
+     "zin": "Vado ___ dottore.",
+     "goed": "dal",
+     "fout": [
+      "del",
+      "nel"
+     ],
+     "nl": "Ik ga naar de dokter."
+    },
+    {
+     "zin": "Vado ___ Roma.",
+     "goed": "a",
+     "fout": [
+      "in",
+      "da"
+     ],
+     "nl": "Ik ga naar Rome."
+    },
+    {
+     "zin": "Abito ___ Olanda.",
+     "goed": "in",
+     "fout": [
+      "a",
+      "al"
+     ],
+     "nl": "Ik woon in Nederland."
+    },
+    {
+     "zin": "Il treno parte ___ dieci.",
+     "goed": "alle",
+     "fout": [
+      "al",
+      "dalle"
+     ],
+     "nl": "De trein vertrekt om tien uur."
+    }
+   ],
+   [
+    {
+     "zin": "Andiamo ___ aeroporto.",
+     "goed": "all'",
+     "fout": [
+      "al",
+      "alla"
+     ],
+     "nl": "We gaan naar het vliegveld."
+    },
+    {
+     "zin": "Il numero ___ casa.",
+     "goed": "della",
+     "fout": [
+      "dal",
+      "alla"
+     ],
+     "nl": "Het nummer van het huis."
+    },
+    {
+     "zin": "Lavoro ___ nove alle cinque.",
+     "goed": "dalle",
+     "fout": [
+      "alle",
+      "delle"
+     ],
+     "nl": "Ik werk van negen tot vijf."
+    },
+    {
+     "zin": "Le chiavi sono ___ borsa.",
+     "goed": "nella",
+     "fout": [
+      "nel",
+      "della"
+     ],
+     "nl": "De sleutels zitten in de tas."
+    },
+    {
+     "zin": "Vengo ___ Utrecht.",
+     "goed": "da",
+     "fout": [
+      "di",
+      "a"
+     ],
+     "nl": "Ik kom uit Utrecht."
+    },
+    {
+     "zin": "Andiamo ___ Italia.",
+     "goed": "in",
+     "fout": [
+      "a",
+      "alla"
+     ],
+     "nl": "We gaan naar Italië."
+    },
+    {
+     "zin": "Il gatto dorme ___ sedia.",
+     "goed": "sulla",
+     "fout": [
+      "sul",
+      "nel"
+     ],
+     "nl": "De kat slaapt op de stoel."
+    },
+    {
+     "zin": "Un gelato ___ cioccolato.",
+     "goed": "al",
+     "fout": [
+      "alla",
+      "nel"
+     ],
+     "nl": "Een chocolade-ijsje."
+    }
+   ]
+  ]
+ },
+ {
+  "id": "imperfetto",
+  "titel": "Hoe het vroeger was",
+  "uitleg": [
+   "De imperfetto beschrijft hoe iets was of wat je altijd deed: ero stanco, abitavo a Roma.",
+   "Voor één afgeronde gebeurtenis gebruik je de passato prossimo: ieri ho mangiato una pizza."
+  ],
+  "tabel": [
+   [
+    "",
+    "essere",
+    "avere",
+    "parlare"
+   ],
+   [
+    "io",
+    "ero",
+    "avevo",
+    "parlavo"
+   ],
+   [
+    "tu",
+    "eri",
+    "avevi",
+    "parlavi"
+   ],
+   [
+    "lui, lei, u",
+    "era",
+    "aveva",
+    "parlava"
+   ],
+   [
+    "noi",
+    "eravamo",
+    "avevamo",
+    "parlavamo"
+   ],
+   [
+    "voi",
+    "eravate",
+    "avevate",
+    "parlavate"
+   ],
+   [
+    "loro",
+    "erano",
+    "avevano",
+    "parlavano"
+   ]
+  ],
+  "voorbeelden": [
+   [
+    "Ero stanco.",
+    "Ik was moe."
+   ],
+   [
+    "Da bambino abitavo qui.",
+    "Als kind woonde ik hier."
+   ],
+   [
+    "Faceva caldo.",
+    "Het was warm."
+   ]
+  ],
+  "oefeningen": [
+   [
+    {
+     "zin": "Ieri io ___ stanco. (essere)",
+     "goed": "ero",
+     "fout": [
+      "era",
+      "eri"
+     ],
+     "nl": "Gisteren was ik moe."
+    },
+    {
+     "zin": "Il tempo ___ bello. (essere)",
+     "goed": "era",
+     "fout": [
+      "erano",
+      "ero"
+     ],
+     "nl": "Het weer was mooi."
+    },
+    {
+     "zin": "Noi ___ fame. (avere)",
+     "goed": "avevamo",
+     "fout": [
+      "avevano",
+      "avevate"
+     ],
+     "nl": "We hadden honger."
+    },
+    {
+     "zin": "Da bambino ___ a Pisa. (io, abitare)",
+     "goed": "abitavo",
+     "fout": [
+      "abitava",
+      "abitavi"
+     ],
+     "nl": "Als kind woonde ik in Pisa."
+    },
+    {
+     "zin": "Loro ___ sempre insieme. (mangiare)",
+     "goed": "mangiavano",
+     "fout": [
+      "mangiava",
+      "mangiavamo"
+     ],
+     "nl": "Zij aten altijd samen."
+    },
+    {
+     "zin": "Tu ___ al bar? (essere)",
+     "goed": "eri",
+     "fout": [
+      "ero",
+      "era"
+     ],
+     "nl": "Was jij in de bar?"
+    },
+    {
+     "zin": "Ieri ___ una mela. (io, één keer)",
+     "goed": "ho mangiato",
+     "fout": [
+      "mangiavo",
+      "mangio"
+     ],
+     "nl": "Gisteren heb ik een appel gegeten."
+    },
+    {
+     "zin": "Mia nonna ___ bene. (cucinare)",
+     "goed": "cucinava",
+     "fout": [
+      "cucinavo",
+      "cucinavano"
+     ],
+     "nl": "Mijn oma kookte goed."
+    }
+   ],
+   [
+    {
+     "zin": "I negozi ___ chiusi. (essere)",
+     "goed": "erano",
+     "fout": [
+      "era",
+      "eravamo"
+     ],
+     "nl": "De winkels waren gesloten."
+    },
+    {
+     "zin": "Io ___ un cane. (avere)",
+     "goed": "avevo",
+     "fout": [
+      "aveva",
+      "avevi"
+     ],
+     "nl": "Ik had een hond."
+    },
+    {
+     "zin": "Voi ___ in vacanza? (essere)",
+     "goed": "eravate",
+     "fout": [
+      "eravamo",
+      "erano"
+     ],
+     "nl": "Waren jullie op vakantie?"
+    },
+    {
+     "zin": "Ogni estate ___ al mare. (noi, andare)",
+     "goed": "andavamo",
+     "fout": [
+      "andavate",
+      "andavano"
+     ],
+     "nl": "Elke zomer gingen we naar zee."
+    },
+    {
+     "zin": "___ freddo. (fare)",
+     "goed": "Faceva",
+     "fout": [
+      "Facevo",
+      "Facevano"
+     ],
+     "nl": "Het was koud."
+    },
+    {
+     "zin": "Mentre ___, piove. (io, camminare)",
+     "goed": "cammino",
+     "fout": [
+      "camminavo",
+      "camminava"
+     ],
+     "nl": "Terwijl ik loop, regent het."
+    },
+    {
+     "zin": "Marco ___ in fabbrica. (lavorare)",
+     "goed": "lavorava",
+     "fout": [
+      "lavoravo",
+      "lavoravi"
+     ],
+     "nl": "Marco werkte in de fabriek."
+    },
+    {
+     "zin": "Tu ___ sempre la musica. (ascoltare)",
+     "goed": "ascoltavi",
+     "fout": [
+      "ascoltava",
+      "ascoltavo"
+     ],
+     "nl": "Jij luisterde altijd naar muziek."
+    }
+   ]
+  ]
+ }
+]
